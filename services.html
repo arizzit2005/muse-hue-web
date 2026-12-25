@@ -1,0 +1,1553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services | Muse &amp; Hue Unisex Salon</title>
+<meta name="description" content="Explore every Muse &amp; Hue salon service with transparent prices. Add services to your cart and send an appointment enquiry on WhatsApp.">
+<meta name="theme-color" content="#090908">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+/* MUSE & HUE — COMPLETE SERVICE CATALOGUE */
+.services-page{--mh-black:#0b0a08;--mh-coal:#191711;--mh-gold:#c9a45f;--mh-champagne:#ecd8b0;--mh-ivory:#f5efe4;--mh-paper:#fffaf2;--mh-line:rgba(119,91,48,.18);background:#f4eee3;color:#211d16}
+.services-page .site-header{background:rgba(9,9,8,.97);border-bottom:1px solid rgba(201,164,95,.28)}
+.services-page .nav-wrap{min-height:82px}.services-page .brand{max-width:190px}.services-page .brand-logo{max-height:66px;object-fit:contain}
+.services-page .nav-links a{font-size:12px;letter-spacing:.045em}.services-page .nav-links a.active{color:var(--mh-champagne)}
+.services-page .btn{background:linear-gradient(135deg,#f1dfbd,#c39a53);color:#17130d;border-color:#d8b779;box-shadow:0 8px 24px rgba(171,130,58,.2)}
+.mh-service-hero{position:relative;isolation:isolate;overflow:hidden;min-height:470px;display:flex;align-items:center;background:#0b0a08;color:#f7f0e4}
+.mh-service-hero:before{position:absolute;inset:0;z-index:-2;content:"";background:linear-gradient(90deg,rgba(7,7,6,.96),rgba(7,7,6,.78) 45%,rgba(7,7,6,.16)),url('https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1800&q=85') center/cover;transform:scale(1.02)}
+.mh-service-hero:after{position:absolute;inset:0;z-index:-1;content:"";background:linear-gradient(0deg,rgba(0,0,0,.35),transparent 45%)}
+.mh-hero-inner{width:min(1280px,calc(100% - 56px));margin:auto;padding:78px 0 88px}
+.mh-hero-kicker,.mh-eyebrow{font:700 10px/1.4 'DM Sans',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#d7b779}
+.mh-service-hero h1{max-width:760px;margin:18px 0 20px;font:500 clamp(48px,6.2vw,82px)/.98 'Cormorant Garamond',Georgia,serif;letter-spacing:-.035em;color:#f8f0e5}
+.mh-service-hero h1 em{color:#dfbd7d;font-weight:400}
+.mh-service-hero p{max-width:560px;color:rgba(248,240,229,.78);font:400 14px/1.9 'DM Sans',sans-serif}
+.mh-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.mh-hero-btn{min-height:47px;display:inline-flex;align-items:center;gap:12px;padding:0 23px;border-radius:50px;background:linear-gradient(135deg,#f2dfb7,#c69d59);color:#17130c;font:700 11px 'DM Sans',sans-serif;border:1px solid #e3c78f;transition:.25s}.mh-hero-btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0005}.mh-hero-btn.secondary{background:transparent;color:#f5ead5;border-color:#c9a45f}
+.mh-trust{background:#e9decb;border-bottom:1px solid rgba(119,91,48,.16)}.mh-trust-inner{width:min(1280px,calc(100% - 56px));margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}.mh-trust-item{min-height:74px;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px;border-right:1px solid rgba(119,91,48,.17)}.mh-trust-item:last-child{border:0}.mh-trust-icon{font-size:21px;color:#9c753b}.mh-trust-item strong{display:block;font:700 11px 'DM Sans',sans-serif;color:#282218}.mh-trust-item small{display:block;margin-top:4px;color:#857968;font:10px 'DM Sans',sans-serif}
+.mh-catalog{padding:72px 0 50px;background:radial-gradient(ellipse at 0 0,rgba(211,183,135,.16),transparent 30%),linear-gradient(180deg,#f8f3e9,#f1e9dd)}.mh-catalog-inner{width:min(1280px,calc(100% - 56px));margin:auto}
+.mh-catalog-intro{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:end;margin-bottom:30px}.mh-catalog-intro h2{margin:13px 0 0;font:500 clamp(40px,5vw,65px)/.96 'Cormorant Garamond',Georgia,serif;letter-spacing:-.04em;color:#19160f}.mh-catalog-intro h2 em{color:#ac8547}.mh-catalog-intro p{max-width:465px;padding-left:26px;border-left:1px solid #b68d4a;color:#726959;font:13px/1.9 'DM Sans',sans-serif}
+.mh-catalog-tools{display:grid;grid-template-columns:1fr;gap:15px;margin:30px 0 38px;padding:17px;border:1px solid rgba(121,92,47,.17);border-radius:18px;background:rgba(255,250,242,.88);box-shadow:0 8px 24px rgba(40,28,11,.035)}
+.mh-category-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;min-width:0;padding:0;overflow:visible}
+.mh-category-nav button{display:flex;min-width:0;min-height:45px;align-items:center;justify-content:center;padding:8px 11px;border:1px solid rgba(118,88,43,.2);border-radius:999px;background:#fffaf2;color:#3d3529;text-align:center;white-space:normal;line-height:1.35;font:600 10px/1.35 'DM Sans',sans-serif;cursor:pointer;transition:background .22s,color .22s,border-color .22s,transform .22s,box-shadow .22s}
+.mh-category-nav button:hover{border-color:#b78a43;transform:translateY(-1px);box-shadow:0 5px 14px rgba(40,28,11,.07)}
+.mh-category-nav button:hover,.mh-category-nav button.active{background:#100f0c;color:#e8cb91;border-color:#b78a43}
+.mh-category-nav button:focus-visible{outline:2px solid #b78a43;outline-offset:3px}
+.mh-search-row{display:flex;justify-content:flex-end;align-items:center;gap:12px}
+.mh-filter-status{margin-right:auto;color:#83745d;font:10px 'DM Sans',sans-serif;letter-spacing:.04em}
+.mh-search{width:min(390px,100%);min-height:43px;padding:0 16px;border:1px solid rgba(118,88,43,.2);border-radius:50px;background:#fffdf8;color:#221c12;font:12px 'DM Sans',sans-serif;outline:none}
+.mh-search:focus{border-color:#b78a43;box-shadow:0 0 0 3px rgba(183,138,67,.14)}
+.mh-category-section[hidden]{display:none!important}
+.mh-service-card[hidden]{display:none!important}
+@media(max-width:1050px){.mh-category-nav{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.mh-catalog-tools{display:grid;gap:12px;padding:12px}.mh-category-nav{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.mh-category-nav button{min-height:42px;padding:7px 8px;font-size:9px}.mh-search-row{display:grid;grid-template-columns:1fr}.mh-search{width:100%}}
+@media(max-width:440px){.mh-category-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.mh-category-nav button{min-height:43px;font-size:9px}.mh-filter-status{font-size:9px}}
+.mh-category-section{padding:0 0 55px;scroll-margin-top:100px}.mh-category-heading{display:grid;grid-template-columns:1fr auto;align-items:end;gap:10px;margin-bottom:19px;padding-bottom:14px;border-bottom:1px solid rgba(111,82,39,.22)}.mh-category-number{grid-column:1/-1;color:#a17a40;font:700 9px 'DM Sans',sans-serif;letter-spacing:.23em;text-transform:uppercase}.mh-category-title-row{display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}.mh-category-title-row h2{font:500 clamp(30px,3.3vw,42px)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em;color:#17140f}.mh-category-title-row p{color:#736a5d;font:12px 'DM Sans',sans-serif}.mh-category-count{padding:7px 11px;border:1px solid rgba(161,122,64,.28);border-radius:30px;color:#88652f;font:700 9px 'DM Sans',sans-serif;letter-spacing:.13em;white-space:nowrap}
+.mh-product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.mh-service-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid rgba(126,94,46,.18);border-radius:17px;background:#fffaf2;box-shadow:0 7px 22px rgba(41,29,11,.05);transition:transform .28s,box-shadow .28s,border-color .28s}.mh-service-card:hover{transform:translateY(-5px);border-color:rgba(183,138,67,.6);box-shadow:0 17px 35px rgba(41,29,11,.12)}.mh-service-card[hidden]{display:none!important}
+.mh-card-image-wrap{height:174px;position:relative;overflow:hidden;background:linear-gradient(135deg,#2b251b,#a88a5d)}.mh-card-image{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s,filter .35s;filter:saturate(.82) contrast(1.04)}.mh-service-card:hover .mh-card-image{transform:scale(1.055);filter:saturate(1) contrast(1.04)}.mh-card-image-wrap.image-fallback:after{content:'M&H';position:absolute;inset:0;display:grid;place-items:center;color:rgba(241,220,182,.85);font:500 45px 'Cormorant Garamond',serif;letter-spacing:.08em;background:radial-gradient(circle at 70% 25%,#80653e,#201b13 72%)}.mh-image-label{position:absolute;left:11px;bottom:10px;padding:6px 8px;border:1px solid rgba(237,216,176,.45);border-radius:5px;background:rgba(9,8,7,.55);color:#f2dfb9;font:700 8px 'DM Sans',sans-serif;letter-spacing:.13em;backdrop-filter:blur(8px)}
+.mh-card-content{display:flex;flex:1;flex-direction:column;padding:16px 16px 15px}.mh-card-category{color:#a27c42;font:700 8px 'DM Sans',sans-serif;letter-spacing:.17em;text-transform:uppercase}.mh-card-content h3{min-height:44px;margin:8px 0 6px;color:#1d1912;font:600 20px/1.08 'Cormorant Garamond',Georgia,serif;letter-spacing:-.01em}.mh-card-content p{min-height:40px;color:#786e60;font:11px/1.6 'DM Sans',sans-serif}.mh-card-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:9px;margin-top:auto;padding-top:13px;border-top:1px solid rgba(118,88,43,.14)}.mh-card-price small{display:block;margin-bottom:3px;color:#93846d;font:9px 'DM Sans',sans-serif}.mh-card-price strong{display:block;color:#211a10;font:600 19px/1.1 'Cormorant Garamond',Georgia,serif}.mh-add-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:0 12px;border:1px solid #ad8444;border-radius:40px;background:#11100d;color:#edd6a6;font:700 9px 'DM Sans',sans-serif;white-space:nowrap;transition:.22s}.mh-add-btn:hover,.mh-add-btn.added{background:linear-gradient(135deg,#ead4a4,#c39a57);color:#17130b;border-color:#c39a57}.mh-add-btn span{font-size:14px;line-height:1}
+.mh-empty-search{display:none;padding:32px;border:1px dashed rgba(161,122,64,.45);border-radius:15px;color:#786e60;text-align:center;font:13px 'DM Sans',sans-serif}.mh-empty-search.visible{display:block}
+.mh-cart-reminder{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:5px 0 0;padding:24px 28px;border:1px solid rgba(198,159,93,.38);border-radius:17px;background:linear-gradient(110deg,#14120d,#2a2115);color:#f5ecdd}.mh-cart-reminder h3{font:500 27px 'Cormorant Garamond',serif}.mh-cart-reminder p{margin-top:4px;color:rgba(245,236,221,.66);font:11px 'DM Sans',sans-serif}.mh-cart-reminder button{min-height:43px;padding:0 20px;border:1px solid #d6b675;border-radius:30px;background:#e5c98c;color:#17120a;font:700 10px 'DM Sans',sans-serif}
+/* cart button + drawer */
+.mh-cart-fab{position:fixed;right:22px;bottom:22px;z-index:150;display:flex;align-items:center;gap:10px;min-height:54px;padding:0 17px;border:1px solid #e4c78c;border-radius:40px;background:#11100d;color:#f3ddb0;font:700 11px 'DM Sans',sans-serif;box-shadow:0 12px 35px rgba(0,0,0,.25);cursor:pointer}.mh-cart-count{display:grid;min-width:23px;height:23px;place-items:center;padding:0 6px;border-radius:30px;background:#e5c98c;color:#17120a;font-size:10px}.mh-cart-overlay{position:fixed;inset:0;z-index:180;background:rgba(5,5,4,.6);opacity:0;visibility:hidden;transition:.25s}.mh-cart-overlay.open{opacity:1;visibility:visible}.mh-cart-drawer{position:fixed;top:0;right:0;z-index:190;width:min(440px,100%);height:100%;display:flex;flex-direction:column;background:#f8f1e6;box-shadow:-15px 0 50px rgba(0,0,0,.22);transform:translateX(103%);transition:transform .3s ease}.mh-cart-drawer.open{transform:translateX(0)}.mh-cart-head{display:flex;align-items:center;justify-content:space-between;padding:22px 23px;background:#11100d;color:#f6eddf;border-bottom:1px solid rgba(201,164,95,.3)}.mh-cart-head small{display:block;color:#c6a66b;font:700 8px 'DM Sans',sans-serif;letter-spacing:.24em}.mh-cart-head h3{margin-top:4px;font:500 31px 'Cormorant Garamond',serif}.mh-cart-close{width:37px;height:37px;border:1px solid rgba(230,207,162,.5);border-radius:50%;background:transparent;color:#f5e5c4;font-size:20px}.mh-cart-items{flex:1;overflow:auto;padding:16px 18px}.mh-cart-empty{padding:46px 18px;text-align:center;color:#756c5d;font:13px/1.8 'DM Sans',sans-serif}.mh-cart-empty strong{display:block;margin-bottom:9px;color:#211b12;font:500 29px 'Cormorant Garamond',serif}.mh-cart-line{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 2px;border-bottom:1px solid rgba(115,86,43,.17)}.mh-cart-line h4{color:#211b12;font:600 18px/1.1 'Cormorant Garamond',serif}.mh-cart-line small{display:block;margin-top:5px;color:#8a7c65;font:9px 'DM Sans',sans-serif}.mh-cart-line-price{color:#765525;font:700 12px 'DM Sans',sans-serif;white-space:nowrap}.mh-cart-controls{display:flex;align-items:center;gap:7px;margin-top:10px}.mh-cart-controls button{width:27px;height:27px;border:1px solid rgba(123,91,44,.25);border-radius:50%;background:#fffaf2;color:#382d1b}.mh-cart-controls span{min-width:17px;text-align:center;font:700 11px 'DM Sans',sans-serif}.mh-remove{margin-left:6px!important;width:auto!important;padding:0 8px;border:0!important;background:transparent!important;color:#98713c!important;font:10px 'DM Sans',sans-serif}.mh-cart-bottom{padding:18px 20px 22px;background:#fffaf2;border-top:1px solid rgba(115,86,43,.18)}.mh-cart-total{display:flex;justify-content:space-between;align-items:center;color:#211b12;font:600 17px 'Cormorant Garamond',serif}.mh-cart-total strong{font:700 19px 'DM Sans',sans-serif}.mh-cart-disclaimer{margin:8px 0 14px;color:#837765;font:9px/1.5 'DM Sans',sans-serif}.mh-checkout{width:100%;min-height:48px;border:0;border-radius:35px;background:linear-gradient(135deg,#eed8a9,#c39a56);color:#19130a;font:700 11px 'DM Sans',sans-serif}.mh-checkout:disabled{opacity:.45;cursor:not-allowed}.mh-continue{display:block;margin:11px auto 0;border:0;background:transparent;color:#6f5a39;text-decoration:underline;font:10px 'DM Sans',sans-serif}
+.mh-demo-note{margin:13px 0 0;color:#857968;text-align:center;font:9px/1.6 'DM Sans',sans-serif}
+@media(max-width:1050px){.mh-product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.mh-card-image-wrap{height:160px}.mh-catalog-intro{grid-template-columns:1fr .8fr}}
+@media(max-width:760px){.mh-hero-inner,.mh-trust-inner,.mh-catalog-inner{width:calc(100% - 32px)}.mh-service-hero{min-height:430px}.mh-hero-inner{padding:70px 0}.mh-service-hero h1{font-size:clamp(45px,11vw,66px)}.mh-trust-inner{grid-template-columns:repeat(2,1fr)}.mh-trust-item{justify-content:flex-start;min-height:67px;border-bottom:1px solid rgba(119,91,48,.17)}.mh-trust-item:nth-child(2){border-right:0}.mh-trust-item:nth-child(3),.mh-trust-item:nth-child(4){border-bottom:0}.mh-catalog{padding-top:53px}.mh-catalog-intro{grid-template-columns:1fr;gap:14px}.mh-catalog-intro p{padding-left:16px}.mh-catalog-tools{display:block;padding:10px}.mh-category-nav{margin-bottom:10px}.mh-search{width:100%}.mh-product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mh-card-image-wrap{height:150px}.mh-card-content{padding:12px}.mh-card-content h3{font-size:18px;min-height:39px}.mh-card-content p{font-size:10px;min-height:52px}.mh-card-price strong{font-size:17px}.mh-add-btn{padding:0 9px;font-size:8px}.mh-category-title-row{display:block}.mh-category-title-row p{margin-top:7px}.mh-category-count{align-self:start}.mh-cart-reminder{align-items:flex-start;flex-direction:column;padding:20px}.mh-cart-fab{right:12px;bottom:12px}.mh-category-section{padding-bottom:39px}}
+@media(max-width:420px){.mh-product-grid{gap:9px}.mh-card-image-wrap{height:120px}.mh-card-content{padding:10px}.mh-card-category{font-size:7px}.mh-card-content h3{font-size:16px}.mh-card-content p{font-size:9px;min-height:58px}.mh-card-bottom{gap:5px;align-items:center}.mh-card-price small{font-size:8px}.mh-card-price strong{font-size:15px}.mh-add-btn{min-height:32px;padding:0 7px;font-size:7px}.mh-add-btn span{font-size:12px}.mh-category-heading{grid-template-columns:1fr auto}}
+@media(prefers-reduced-motion:reduce){.services-page *, .services-page *:before,.services-page *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Category-only catalogue states */
+.mh-category-section{scroll-margin-top:112px;animation:mh-category-in .32s ease both}
+.mh-category-section[hidden]{display:none!important}
+@keyframes mh-category-in{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.mh-category-section{animation:none}}
+
+</style>
+</head>
+<body class="services-page">
+<a class="skip-link" href="#main">Skip to content</a><div class="scroll-progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Muse & Hue home"><img class="brand-logo" src="assets/images/muse-hue-logo.webp" alt="Muse & Hue Unisex Salon"></a>
+    <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a class="active" aria-current="page" href="services.html">Services</a><a href="stylists.html">Stylists</a><a href="lookbook.html">Lookbook</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions"><a class="btn btn-sm shine" href="book.html">Book a Session <span class="arrow">→</span></a><button class="menu-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation">☰</button></div>
+  </div>
+</header>
+<main id="main">
+<section class="mh-service-hero"><div class="mh-hero-inner"><span class="mh-hero-kicker">THE MUSE &amp; HUE EXPERIENCE</span><h1>Thoughtful care.<br><em>Beautifully you.</em></h1><p>Explore every service, from everyday hair care to professional treatments, grooming and skin rituals. Choose what you need, see the price and add it to your session.</p><div class="mh-hero-actions"><a class="mh-hero-btn" href="#service-menu">Explore the Menu <span>→</span></a><button class="mh-hero-btn secondary" type="button" data-open-cart>View Your Cart <span>＋</span></button></div></div></section>
+<section class="mh-trust"><div class="mh-trust-inner"><div class="mh-trust-item"><span class="mh-trust-icon">✦</span><div><strong>Considered Expertise</strong><small>Care shaped around you</small></div></div><div class="mh-trust-item"><span class="mh-trust-icon">◇</span><div><strong>Trusted Products</strong><small>Professional salon care</small></div></div><div class="mh-trust-item"><span class="mh-trust-icon">✧</span><div><strong>Comfort First</strong><small>Clean, welcoming spaces</small></div></div><div class="mh-trust-item"><span class="mh-trust-icon">◎</span><div><strong>Truly Unisex</strong><small>Made for every guest</small></div></div></div></section>
+<section class="mh-catalog" id="service-menu"><div class="mh-catalog-inner">
+<div class="mh-catalog-intro"><div><span class="mh-eyebrow">THE COMPLETE SERVICE MENU</span><h2>One considered menu<br>for <em>every you.</em></h2></div><p>Browse every treatment and its listed price in one place. Each service has its own card, so you can build a session that suits your needs before contacting the salon.</p></div>
+<div class="mh-catalog-tools">
+  <nav class="mh-category-nav" aria-label="Filter services by category">
+    <button class="active" type="button" data-category-filter="all" aria-pressed="true">All Services</button>
+    <button type="button" data-category-filter="hair" aria-pressed="false">Haircuts &amp; Hair Wash</button>
+    <button type="button" data-category-filter="treatments-men" aria-pressed="false">Hair Treatments · Men</button>
+    <button type="button" data-category-filter="treatments-women" aria-pressed="false">Hair Treatments · Women</button>
+    <button type="button" data-category-filter="grooming" aria-pressed="false">Beard &amp; Grooming</button>
+    <button type="button" data-category-filter="threading" aria-pressed="false">Threading</button>
+    <button type="button" data-category-filter="waxing" aria-pressed="false">Waxing</button>
+    <button type="button" data-category-filter="hand-foot" aria-pressed="false">Hand &amp; Foot Care</button>
+    <button type="button" data-category-filter="lotus-facials" aria-pressed="false">Lotus Professional Facial Rituals</button>
+    <button type="button" data-category-filter="jeannot-facials" aria-pressed="false">Jeannot Facial Rituals</button>
+    <button type="button" data-category-filter="o3-aroma" aria-pressed="false">O3+ &amp; Aroma Magic Facial Rituals</button>
+  </nav>
+  <div class="mh-search-row">
+    <span class="mh-filter-status" id="mhFilterStatus" aria-live="polite">Showing all services</span>
+    <input id="mhServiceSearch" class="mh-search" type="search" placeholder="Search within the selected category…" aria-label="Search services in the selected category">
+  </div>
+</div>
+<div id="mhServiceSections">
+      <section class="mh-category-section" id="category-hair" data-category-section="hair">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 01</div>
+          <div class="mh-category-title-row"><h2>Haircuts &amp; Hair Wash</h2><p>Everyday cuts, washes and considered styling.</p></div>
+          <span class="mh-category-count">07 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="boy haircut">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/man,haircut,barber?lock=31002" alt="Demo image for Boy Haircut" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 01</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Boy Haircut</h3>
+              <p>A tailored haircut shaped around your personal style.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-1" data-name="Boy Haircut" data-price="200" data-price-label="₹200" data-variable="false" aria-label="Add Boy Haircut to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="girl haircut">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/woman,haircut,salon?lock=31003" alt="Demo image for Girl Haircut" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 02</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Girl Haircut</h3>
+              <p>A tailored haircut shaped around your personal style.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹250</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-2" data-name="Girl Haircut" data-price="250" data-price-label="₹250" data-variable="false" aria-label="Add Girl Haircut to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="haircut + hairwash + blowdry (men)">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairwash,shampoo,salon?lock=31004" alt="Demo image for Haircut + Hairwash + Blowdry (Men)" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 03</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Haircut + Hairwash + Blowdry (Men)</h3>
+              <p>A fresh, professional wash with a clean, comfortable finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹250</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-3" data-name="Haircut + Hairwash + Blowdry (Men)" data-price="250" data-price-label="₹250" data-variable="false" aria-label="Add Haircut + Hairwash + Blowdry (Men) to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="hairwash + basic haircut + blowdry (women)">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/woman,haircut,salon?lock=31005" alt="Demo image for Hairwash + Basic Haircut + Blowdry (Women)" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 04</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Hairwash + Basic Haircut + Blowdry (Women)</h3>
+              <p>A fresh, professional wash with a clean, comfortable finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹399</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-4" data-name="Hairwash + Basic Haircut + Blowdry (Women)" data-price="399" data-price-label="₹399" data-variable="false" aria-label="Add Hairwash + Basic Haircut + Blowdry (Women) to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="hairwash + advance haircut + blowdry (women)">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/woman,haircut,salon?lock=31006" alt="Demo image for Hairwash + Advance Haircut + Blowdry (Women)" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 05</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Hairwash + Advance Haircut + Blowdry (Women)</h3>
+              <p>A fresh, professional wash with a clean, comfortable finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹650</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-5" data-name="Hairwash + Advance Haircut + Blowdry (Women)" data-price="650" data-price-label="₹650" data-variable="false" aria-label="Add Hairwash + Advance Haircut + Blowdry (Women) to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="men hairwash">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairwash,shampoo,salon?lock=31007" alt="Demo image for Men Hairwash" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 06</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Men Hairwash</h3>
+              <p>A fresh, professional wash with a clean, comfortable finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹199</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-6" data-name="Men Hairwash" data-price="199" data-price-label="₹199" data-variable="false" aria-label="Add Men Hairwash to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hair" data-name="women hairwash">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/woman,haircut,salon?lock=31008" alt="Demo image for Women Hairwash" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 07</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Haircuts &amp; Hair Wash</span>
+              <h3>Women Hairwash</h3>
+              <p>A fresh, professional wash with a clean, comfortable finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹399</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-7" data-name="Women Hairwash" data-price="399" data-price-label="₹399" data-variable="false" aria-label="Add Women Hairwash to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-treatments-men" data-category-section="treatments-men">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 02</div>
+          <div class="mh-category-title-row"><h2>Hair Treatments · Men</h2><p>Professional hair treatments and colour services.</p></div>
+          <span class="mh-category-count">09 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="nanoplastia">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31009" alt="Demo image for Nanoplastia" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 08</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Nanoplastia</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-8" data-name="Nanoplastia" data-price="2500" data-price-label="₹2,500" data-variable="false" aria-label="Add Nanoplastia to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="botox">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircare,treatment,salon?lock=31010" alt="Demo image for Botox" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 09</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Botox</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-9" data-name="Botox" data-price="2500" data-price-label="₹2,500" data-variable="false" aria-label="Add Botox to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="smoothening">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31011" alt="Demo image for Smoothening" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 10</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Smoothening</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-10" data-name="Smoothening" data-price="2500" data-price-label="₹2,500" data-variable="false" aria-label="Add Smoothening to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="straightening">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31012" alt="Demo image for Straightening" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 11</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Straightening</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-11" data-name="Straightening" data-price="2500" data-price-label="₹2,500" data-variable="false" aria-label="Add Straightening to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="l’oréal hair spa">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairspa,headmassage,salon?lock=31013" alt="Demo image for L’Oréal Hair Spa" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 12</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>L’Oréal Hair Spa</h3>
+              <p>A restorative hair and scalp care experience.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹800</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-12" data-name="L’Oréal Hair Spa" data-price="800" data-price-label="₹800" data-variable="false" aria-label="Add L’Oréal Hair Spa to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="dandruff treatment">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircare,treatment,salon?lock=31014" alt="Demo image for Dandruff Treatment" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 13</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Dandruff Treatment</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-13" data-name="Dandruff Treatment" data-price="1200" data-price-label="₹1,200" data-variable="false" aria-label="Add Dandruff Treatment to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="l’oréal global hair colour">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircolour,hairstylist,salon?lock=31015" alt="Demo image for L’Oréal Global Hair Colour" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 14</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>L’Oréal Global Hair Colour</h3>
+              <p>Professional colour service with a considered salon finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,000</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-14" data-name="L’Oréal Global Hair Colour" data-price="1000" data-price-label="₹1,000" data-variable="false" aria-label="Add L’Oréal Global Hair Colour to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="hair highlight / streak">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircolour,hairstylist,salon?lock=31016" alt="Demo image for Hair Highlight / Streak" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 15</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Hair Highlight / Streak</h3>
+              <p>Professional colour service with a considered salon finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-15" data-name="Hair Highlight / Streak" data-price="2500" data-price-label="₹2,500" data-variable="false" aria-label="Add Hair Highlight / Streak to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-men" data-name="oil massage with shampoo">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairspa,headmassage,salon?lock=31017" alt="Demo image for Oil Massage with Shampoo" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 16</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Men</span>
+              <h3>Oil Massage with Shampoo</h3>
+              <p>A restorative hair and scalp care experience.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-16" data-name="Oil Massage with Shampoo" data-price="500" data-price-label="₹500" data-variable="false" aria-label="Add Oil Massage with Shampoo to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-treatments-women" data-category-section="treatments-women">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 03</div>
+          <div class="mh-category-title-row"><h2>Hair Treatments · Women</h2><p>Smoothing, repair, colour and styling treatments.</p></div>
+          <span class="mh-category-count">14 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="nanoplastia">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31018" alt="Demo image for Nanoplastia" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 17</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Nanoplastia</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>From</small><strong>₹4,999 – ₹5,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-17" data-name="Nanoplastia" data-price="4999" data-price-label="₹4,999 – ₹5,999" data-variable="true" aria-label="Add Nanoplastia to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="botox">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircare,treatment,salon?lock=31019" alt="Demo image for Botox" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 18</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Botox</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>From</small><strong>₹3,999 – ₹4,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-18" data-name="Botox" data-price="3999" data-price-label="₹3,999 – ₹4,999" data-variable="true" aria-label="Add Botox to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="smoothening">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31020" alt="Demo image for Smoothening" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 19</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Smoothening</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>From</small><strong>₹3,499 – ₹4,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-19" data-name="Smoothening" data-price="3499" data-price-label="₹3,499 – ₹4,999" data-variable="true" aria-label="Add Smoothening to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="straightening">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31021" alt="Demo image for Straightening" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 20</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Straightening</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>From</small><strong>₹3,499 – ₹4,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-20" data-name="Straightening" data-price="3499" data-price-label="₹3,499 – ₹4,999" data-variable="true" aria-label="Add Straightening to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="l’oréal hair spa">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairspa,headmassage,salon?lock=31022" alt="Demo image for L’Oréal Hair Spa" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 21</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>L’Oréal Hair Spa</h3>
+              <p>A restorative hair and scalp care experience.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>From</small><strong>₹1,199 – ₹1,899</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-21" data-name="L’Oréal Hair Spa" data-price="1199" data-price-label="₹1,199 – ₹1,899" data-variable="true" aria-label="Add L’Oréal Hair Spa to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="dandruff treatment">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircare,treatment,salon?lock=31023" alt="Demo image for Dandruff Treatment" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 22</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Dandruff Treatment</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-22" data-name="Dandruff Treatment" data-price="1200" data-price-label="₹1,200" data-variable="false" aria-label="Add Dandruff Treatment to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="l’oréal global hair colour">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircolour,hairstylist,salon?lock=31024" alt="Demo image for L’Oréal Global Hair Colour" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 23</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>L’Oréal Global Hair Colour</h3>
+              <p>Professional colour service with a considered salon finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>From</small><strong>₹2,499 – ₹3,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-23" data-name="L’Oréal Global Hair Colour" data-price="2499" data-price-label="₹2,499 – ₹3,999" data-variable="true" aria-label="Add L’Oréal Global Hair Colour to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="root touch-up">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircolour,hairstylist,salon?lock=31025" alt="Demo image for Root Touch-up" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 24</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Root Touch-up</h3>
+              <p>Professional colour service with a considered salon finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,000</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-24" data-name="Root Touch-up" data-price="1000" data-price-label="₹1,000" data-variable="false" aria-label="Add Root Touch-up to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="highlight / streak">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircolour,hairstylist,salon?lock=31026" alt="Demo image for Highlight / Streak" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 25</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Highlight / Streak</h3>
+              <p>Professional colour service with a considered salon finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹250</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-25" data-name="Highlight / Streak" data-price="250" data-price-label="₹250" data-variable="false" aria-label="Add Highlight / Streak to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="oil massage with shampoo">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairspa,headmassage,salon?lock=31027" alt="Demo image for Oil Massage with Shampoo" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 26</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Oil Massage with Shampoo</h3>
+              <p>A restorative hair and scalp care experience.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-26" data-name="Oil Massage with Shampoo" data-price="500" data-price-label="₹500" data-variable="false" aria-label="Add Oil Massage with Shampoo to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="absolute molecular treatment for bonds &amp; damaged hair">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircare,treatment,salon?lock=31028" alt="Demo image for Absolute Molecular Treatment for Bonds &amp; Damaged Hair" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 27</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Absolute Molecular Treatment for Bonds &amp; Damaged Hair</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹3,000</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-27" data-name="Absolute Molecular Treatment for Bonds &amp; Damaged Hair" data-price="3000" data-price-label="₹3,000" data-variable="false" aria-label="Add Absolute Molecular Treatment for Bonds &amp; Damaged Hair to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="keratin alpha treatment">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31029" alt="Demo image for Keratin Alpha Treatment" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 28</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Keratin Alpha Treatment</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-28" data-name="Keratin Alpha Treatment" data-price="2200" data-price-label="₹2,200" data-variable="false" aria-label="Add Keratin Alpha Treatment to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="temporary straightening">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/hairtreatment,hairstraightening,salon?lock=31030" alt="Demo image for Temporary Straightening" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 29</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Temporary Straightening</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹800</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-29" data-name="Temporary Straightening" data-price="800" data-price-label="₹800" data-variable="false" aria-label="Add Temporary Straightening to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="treatments-women" data-name="temporary curling">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/haircare,treatment,salon?lock=31031" alt="Demo image for Temporary Curling" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 30</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hair Treatments · Women</span>
+              <h3>Temporary Curling</h3>
+              <p>A professional treatment selected for smoother, healthier-looking hair.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-30" data-name="Temporary Curling" data-price="1200" data-price-label="₹1,200" data-variable="false" aria-label="Add Temporary Curling to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-grooming" data-category-section="grooming">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 04</div>
+          <div class="mh-category-title-row"><h2>Beard &amp; Grooming</h2><p>Finishing touches for a clean, well-groomed look.</p></div>
+          <span class="mh-category-count">02 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="grooming" data-name="shaving">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/beard,barber,grooming?lock=31032" alt="Demo image for Shaving" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 31</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Beard &amp; Grooming</span>
+              <h3>Shaving</h3>
+              <p>A neat, precise grooming service with attention to detail.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹100</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-31" data-name="Shaving" data-price="100" data-price-label="₹100" data-variable="false" aria-label="Add Shaving to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="grooming" data-name="l’oréal beard colour">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/beard,barber,grooming?lock=31033" alt="Demo image for L’Oréal Beard Colour" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 32</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Beard &amp; Grooming</span>
+              <h3>L’Oréal Beard Colour</h3>
+              <p>A neat, precise grooming service with attention to detail.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-32" data-name="L’Oréal Beard Colour" data-price="200" data-price-label="₹200" data-variable="false" aria-label="Add L’Oréal Beard Colour to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-threading" data-category-section="threading">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 05</div>
+          <div class="mh-category-title-row"><h2>Threading</h2><p>Precise threading services for a clean finish.</p></div>
+          <span class="mh-category-count">05 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="threading" data-name="eyebrow">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/eyebrow,threading,beauty?lock=31034" alt="Demo image for Eyebrow" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 33</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Threading</span>
+              <h3>Eyebrow</h3>
+              <p>A careful, precise service for a clean and defined finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹50</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-33" data-name="Eyebrow" data-price="50" data-price-label="₹50" data-variable="false" aria-label="Add Eyebrow to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="threading" data-name="upper lip">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/eyebrow,threading,beauty?lock=31035" alt="Demo image for Upper Lip" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 34</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Threading</span>
+              <h3>Upper Lip</h3>
+              <p>A careful, precise service for a clean and defined finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹30</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-34" data-name="Upper Lip" data-price="30" data-price-label="₹30" data-variable="false" aria-label="Add Upper Lip to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="threading" data-name="chin">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/eyebrow,threading,beauty?lock=31036" alt="Demo image for Chin" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 35</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Threading</span>
+              <h3>Chin</h3>
+              <p>A careful, precise service for a clean and defined finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹30</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-35" data-name="Chin" data-price="30" data-price-label="₹30" data-variable="false" aria-label="Add Chin to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="threading" data-name="forehead">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/eyebrow,threading,beauty?lock=31037" alt="Demo image for Forehead" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 36</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Threading</span>
+              <h3>Forehead</h3>
+              <p>A careful, precise service for a clean and defined finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹30</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-36" data-name="Forehead" data-price="30" data-price-label="₹30" data-variable="false" aria-label="Add Forehead to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="threading" data-name="full face">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/eyebrow,threading,beauty?lock=31038" alt="Demo image for Full Face" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 37</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Threading</span>
+              <h3>Full Face</h3>
+              <p>A careful, precise service for a clean and defined finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹200</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-37" data-name="Full Face" data-price="200" data-price-label="₹200" data-variable="false" aria-label="Add Full Face to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-waxing" data-category-section="waxing">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 06</div>
+          <div class="mh-category-title-row"><h2>Waxing</h2><p>Professional waxing services by treatment area.</p></div>
+          <span class="mh-category-count">11 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="full hand with underarm">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31039" alt="Demo image for Full Hand with Underarm" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 38</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Full Hand with Underarm</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹800</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-38" data-name="Full Hand with Underarm" data-price="800" data-price-label="₹800" data-variable="false" aria-label="Add Full Hand with Underarm to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="underarm">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31040" alt="Demo image for Underarm" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 39</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Underarm</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹150</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-39" data-name="Underarm" data-price="150" data-price-label="₹150" data-variable="false" aria-label="Add Underarm to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="half leg">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31041" alt="Demo image for Half Leg" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 40</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Half Leg</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-40" data-name="Half Leg" data-price="500" data-price-label="₹500" data-variable="false" aria-label="Add Half Leg to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="full leg">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31042" alt="Demo image for Full Leg" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 41</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Full Leg</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹900</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-41" data-name="Full Leg" data-price="900" data-price-label="₹900" data-variable="false" aria-label="Add Full Leg to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="half back">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31043" alt="Demo image for Half Back" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 42</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Half Back</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹400</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-42" data-name="Half Back" data-price="400" data-price-label="₹400" data-variable="false" aria-label="Add Half Back to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="full back">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31044" alt="Demo image for Full Back" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 43</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Full Back</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹700</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-43" data-name="Full Back" data-price="700" data-price-label="₹700" data-variable="false" aria-label="Add Full Back to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="full front">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31045" alt="Demo image for Full Front" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 44</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Full Front</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹700</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-44" data-name="Full Front" data-price="700" data-price-label="₹700" data-variable="false" aria-label="Add Full Front to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="full face">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31046" alt="Demo image for Full Face" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 45</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Full Face</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-45" data-name="Full Face" data-price="500" data-price-label="₹500" data-variable="false" aria-label="Add Full Face to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="upper lip">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31047" alt="Demo image for Upper Lip" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 46</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Upper Lip</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹100</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-46" data-name="Upper Lip" data-price="100" data-price-label="₹100" data-variable="false" aria-label="Add Upper Lip to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="chin">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31048" alt="Demo image for Chin" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 47</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Chin</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹100</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-47" data-name="Chin" data-price="100" data-price-label="₹100" data-variable="false" aria-label="Add Chin to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="waxing" data-name="full body">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/waxing,beauty,spa?lock=31049" alt="Demo image for Full Body" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 48</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Waxing</span>
+              <h3>Full Body</h3>
+              <p>A professional waxing service for a smooth, cared-for finish.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹3,500</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-48" data-name="Full Body" data-price="3500" data-price-label="₹3,500" data-variable="false" aria-label="Add Full Body to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-hand-foot" data-category-section="hand-foot">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 07</div>
+          <div class="mh-category-title-row"><h2>Hand &amp; Foot Care</h2><p>Manicure, pedicure and complete hand-and-foot care.</p></div>
+          <span class="mh-category-count">09 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="manicure with aroma magic">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31050" alt="Demo image for Manicure with Aroma Magic" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 49</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Manicure with Aroma Magic</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹499</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-49" data-name="Manicure with Aroma Magic" data-price="499" data-price-label="₹499" data-variable="false" aria-label="Add Manicure with Aroma Magic to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="manicure with lotus premium">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31051" alt="Demo image for Manicure with Lotus Premium" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 50</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Manicure with Lotus Premium</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹599</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-50" data-name="Manicure with Lotus Premium" data-price="599" data-price-label="₹599" data-variable="false" aria-label="Add Manicure with Lotus Premium to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="manicure with crystal spa">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31052" alt="Demo image for Manicure with Crystal Spa" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 51</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Manicure with Crystal Spa</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹799</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-51" data-name="Manicure with Crystal Spa" data-price="799" data-price-label="₹799" data-variable="false" aria-label="Add Manicure with Crystal Spa to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="pedicure with aroma magic">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31053" alt="Demo image for Pedicure with Aroma Magic" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 52</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Pedicure with Aroma Magic</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹799</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-52" data-name="Pedicure with Aroma Magic" data-price="799" data-price-label="₹799" data-variable="false" aria-label="Add Pedicure with Aroma Magic to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="pedicure with lotus premium">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31054" alt="Demo image for Pedicure with Lotus Premium" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 53</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Pedicure with Lotus Premium</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹899</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-53" data-name="Pedicure with Lotus Premium" data-price="899" data-price-label="₹899" data-variable="false" aria-label="Add Pedicure with Lotus Premium to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="pedicure with crystal spa">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31055" alt="Demo image for Pedicure with Crystal Spa" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 54</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Pedicure with Crystal Spa</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,199</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-54" data-name="Pedicure with Crystal Spa" data-price="1199" data-price-label="₹1,199" data-variable="false" aria-label="Add Pedicure with Crystal Spa to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="manicure &amp; pedicure with aroma magic">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31056" alt="Demo image for Manicure &amp; Pedicure with Aroma Magic" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 55</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Manicure &amp; Pedicure with Aroma Magic</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,199</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-55" data-name="Manicure &amp; Pedicure with Aroma Magic" data-price="1199" data-price-label="₹1,199" data-variable="false" aria-label="Add Manicure &amp; Pedicure with Aroma Magic to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="manicure &amp; pedicure with lotus premium">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31057" alt="Demo image for Manicure &amp; Pedicure with Lotus Premium" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 56</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Manicure &amp; Pedicure with Lotus Premium</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,399</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-56" data-name="Manicure &amp; Pedicure with Lotus Premium" data-price="1399" data-price-label="₹1,399" data-variable="false" aria-label="Add Manicure &amp; Pedicure with Lotus Premium to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="hand-foot" data-name="manicure &amp; pedicure with crystal spa">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/manicure,pedicure,nailcare?lock=31058" alt="Demo image for Manicure &amp; Pedicure with Crystal Spa" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 57</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Hand &amp; Foot Care</span>
+              <h3>Manicure &amp; Pedicure with Crystal Spa</h3>
+              <p>A considered nail-care ritual for hands and feet.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,799</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-57" data-name="Manicure &amp; Pedicure with Crystal Spa" data-price="1799" data-price-label="₹1,799" data-variable="false" aria-label="Add Manicure &amp; Pedicure with Crystal Spa to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-lotus-facials" data-category-section="lotus-facials">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 08</div>
+          <div class="mh-category-title-row"><h2>Lotus Professional Facial Rituals</h2><p>Professional facial rituals for different skin goals.</p></div>
+          <span class="mh-category-count">09 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="lotus cleanup">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31059" alt="Demo image for Lotus Cleanup" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 58</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Lotus Cleanup</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹599</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-58" data-name="Lotus Cleanup" data-price="599" data-price-label="₹599" data-variable="false" aria-label="Add Lotus Cleanup to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="lotus facial glow">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31060" alt="Demo image for Lotus Facial Glow" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 59</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Lotus Facial Glow</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-59" data-name="Lotus Facial Glow" data-price="999" data-price-label="₹999" data-variable="false" aria-label="Add Lotus Facial Glow to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="lotus deep cleansing facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31061" alt="Demo image for Lotus Deep Cleansing Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 60</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Lotus Deep Cleansing Facial</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,199</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-60" data-name="Lotus Deep Cleansing Facial" data-price="1199" data-price-label="₹1,199" data-variable="false" aria-label="Add Lotus Deep Cleansing Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="instafair brightening facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31062" alt="Demo image for Instafair Brightening Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 61</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Instafair Brightening Facial</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,899</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-61" data-name="Instafair Brightening Facial" data-price="1899" data-price-label="₹1,899" data-variable="false" aria-label="Add Instafair Brightening Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="bridal glow brightening facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31063" alt="Demo image for Bridal Glow Brightening Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 62</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Bridal Glow Brightening Facial</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,499</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-62" data-name="Bridal Glow Brightening Facial" data-price="1499" data-price-label="₹1,499" data-variable="false" aria-label="Add Bridal Glow Brightening Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="gold sheen luxury gold facial · 60 min">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31064" alt="Demo image for Gold Sheen Luxury Gold Facial · 60 min" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 63</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Gold Sheen Luxury Gold Facial · 60 min</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,399</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-63" data-name="Gold Sheen Luxury Gold Facial · 60 min" data-price="2399" data-price-label="₹2,399" data-variable="false" aria-label="Add Gold Sheen Luxury Gold Facial · 60 min to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="korean glow facial · 60 min">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31065" alt="Demo image for Korean Glow Facial · 60 min" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 64</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Korean Glow Facial · 60 min</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-64" data-name="Korean Glow Facial · 60 min" data-price="2999" data-price-label="₹2,999" data-variable="false" aria-label="Add Korean Glow Facial · 60 min to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="acne x clarifying facial · 60 min">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31066" alt="Demo image for Acne X Clarifying Facial · 60 min" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 65</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Acne X Clarifying Facial · 60 min</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,899</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-65" data-name="Acne X Clarifying Facial · 60 min" data-price="1899" data-price-label="₹1,899" data-variable="false" aria-label="Add Acne X Clarifying Facial · 60 min to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="lotus-facials" data-name="body polishing">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/bodyspa,massage,wellness?lock=31067" alt="Demo image for Body Polishing" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 66</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Lotus Professional Facial Rituals</span>
+              <h3>Body Polishing</h3>
+              <p>A restorative body-care experience in a calm salon setting.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-66" data-name="Body Polishing" data-price="2999" data-price-label="₹2,999" data-variable="false" aria-label="Add Body Polishing to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-jeannot-facials" data-category-section="jeannot-facials">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 09</div>
+          <div class="mh-category-title-row"><h2>Jeannot Facial Rituals</h2><p>Targeted facial care and skin treatments.</p></div>
+          <span class="mh-category-count">06 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="jeannot-facials" data-name="classic glow clean-up">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31068" alt="Demo image for Classic Glow Clean-up" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 67</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Jeannot Facial Rituals</span>
+              <h3>Classic Glow Clean-up</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹799</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-67" data-name="Classic Glow Clean-up" data-price="799" data-price-label="₹799" data-variable="false" aria-label="Add Classic Glow Clean-up to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="jeannot-facials" data-name="jeannot d-tan">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/skincare,beautytreatment,spa?lock=31069" alt="Demo image for Jeannot D-Tan" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 68</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Jeannot Facial Rituals</span>
+              <h3>Jeannot D-Tan</h3>
+              <p>A targeted de-tan service for the selected area.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹600</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-68" data-name="Jeannot D-Tan" data-price="600" data-price-label="₹600" data-variable="false" aria-label="Add Jeannot D-Tan to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="jeannot-facials" data-name="d-tan with any facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/skincare,beautytreatment,spa?lock=31070" alt="Demo image for D-Tan with Any Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 69</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Jeannot Facial Rituals</span>
+              <h3>D-Tan with Any Facial</h3>
+              <p>A targeted de-tan service for the selected area.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Add-on</small><strong>₹500 extra</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-69" data-name="D-Tan with Any Facial" data-price="500" data-price-label="₹500 extra" data-variable="false" aria-label="Add D-Tan with Any Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="jeannot-facials" data-name="jeannot deep hydration">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31071" alt="Demo image for Jeannot Deep Hydration" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 70</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Jeannot Facial Rituals</span>
+              <h3>Jeannot Deep Hydration</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,599</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-70" data-name="Jeannot Deep Hydration" data-price="2599" data-price-label="₹2,599" data-variable="false" aria-label="Add Jeannot Deep Hydration to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="jeannot-facials" data-name="jeannot anti-pollution treatment">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31072" alt="Demo image for Jeannot Anti-Pollution Treatment" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 71</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Jeannot Facial Rituals</span>
+              <h3>Jeannot Anti-Pollution Treatment</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,599</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-71" data-name="Jeannot Anti-Pollution Treatment" data-price="2599" data-price-label="₹2,599" data-variable="false" aria-label="Add Jeannot Anti-Pollution Treatment to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="jeannot-facials" data-name="jeannot anti-aging">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31073" alt="Demo image for Jeannot Anti-Aging" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 72</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">Jeannot Facial Rituals</span>
+              <h3>Jeannot Anti-Aging</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹2,599</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-72" data-name="Jeannot Anti-Aging" data-price="2599" data-price-label="₹2,599" data-variable="false" aria-label="Add Jeannot Anti-Aging to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section>
+      <section class="mh-category-section" id="category-o3-aroma" data-category-section="o3-aroma">
+        <div class="mh-category-heading">
+          <div class="mh-category-number">SERVICE COLLECTION · 10</div>
+          <div class="mh-category-title-row"><h2>O3+ &amp; Aroma Magic Facial Rituals</h2><p>Facials, D-Tan, massage and occasion-ready services.</p></div>
+          <span class="mh-category-count">10 SERVICES</span>
+        </div>
+        <div class="mh-product-grid">
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="o3+ classic glow face clean-up">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31074" alt="Demo image for O3+ Classic Glow Face Clean-up" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 73</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>O3+ Classic Glow Face Clean-up</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹699</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-73" data-name="O3+ Classic Glow Face Clean-up" data-price="699" data-price-label="₹699" data-variable="false" aria-label="Add O3+ Classic Glow Face Clean-up to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="o3+ advance facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31075" alt="Demo image for O3+ Advance Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 74</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>O3+ Advance Facial</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-74" data-name="O3+ Advance Facial" data-price="1999" data-price-label="₹1,999" data-variable="false" aria-label="Add O3+ Advance Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="aroma magic fruit facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31076" alt="Demo image for Aroma Magic Fruit Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 75</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Aroma Magic Fruit Facial</h3>
+              <p>A professional skin-care ritual selected for your individual needs.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-75" data-name="Aroma Magic Fruit Facial" data-price="999" data-price-label="₹999" data-variable="false" aria-label="Add Aroma Magic Fruit Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="raaga face &amp; neck d-tan">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/skincare,beautytreatment,spa?lock=31077" alt="Demo image for Raaga Face &amp; Neck D-Tan" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 76</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Raaga Face &amp; Neck D-Tan</h3>
+              <p>A targeted de-tan service for the selected area.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹299</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-76" data-name="Raaga Face &amp; Neck D-Tan" data-price="299" data-price-label="₹299" data-variable="false" aria-label="Add Raaga Face &amp; Neck D-Tan to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="o3+ face &amp; neck d-tan">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/skincare,beautytreatment,spa?lock=31078" alt="Demo image for O3+ Face &amp; Neck D-Tan" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 77</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>O3+ Face &amp; Neck D-Tan</h3>
+              <p>A targeted de-tan service for the selected area.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹599</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-77" data-name="O3+ Face &amp; Neck D-Tan" data-price="599" data-price-label="₹599" data-variable="false" aria-label="Add O3+ Face &amp; Neck D-Tan to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="raaga full hand d-tan">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/skincare,beautytreatment,spa?lock=31079" alt="Demo image for Raaga Full Hand D-Tan" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 78</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Raaga Full Hand D-Tan</h3>
+              <p>A targeted de-tan service for the selected area.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,199</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-78" data-name="Raaga Full Hand D-Tan" data-price="1199" data-price-label="₹1,199" data-variable="false" aria-label="Add Raaga Full Hand D-Tan to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="raaga full body d-tan">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/bodyspa,massage,wellness?lock=31080" alt="Demo image for Raaga Full Body D-Tan" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 79</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Raaga Full Body D-Tan</h3>
+              <p>A targeted de-tan service for the selected area.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹3,499</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-79" data-name="Raaga Full Body D-Tan" data-price="3499" data-price-label="₹3,499" data-variable="false" aria-label="Add Raaga Full Body D-Tan to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="body massage with oil / cream">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/bodyspa,massage,wellness?lock=31081" alt="Demo image for Body Massage with Oil / Cream" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 80</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Body Massage with Oil / Cream</h3>
+              <p>A restorative body-care experience in a calm salon setting.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,499</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-80" data-name="Body Massage with Oil / Cream" data-price="1499" data-price-label="₹1,499" data-variable="false" aria-label="Add Body Massage with Oil / Cream to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="party makeup">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/makeup,beautyartist,salon?lock=31082" alt="Demo image for Party Makeup" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 81</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Party Makeup</h3>
+              <p>A polished makeup service for your chosen occasion.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,999</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-81" data-name="Party Makeup" data-price="1999" data-price-label="₹1,999" data-variable="false" aria-label="Add Party Makeup to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article>
+          <article class="mh-service-card" data-service-card data-category="o3-aroma" data-name="hydra machine add-on with any facial">
+            <div class="mh-card-image-wrap">
+              <img class="mh-card-image" src="https://loremflickr.com/720/520/facial,skincare,beautyspa?lock=31083" alt="Demo image for Hydra Machine Add-on with Any Facial" loading="lazy" decoding="async" onerror="this.style.display='none';this.parentElement.classList.add('image-fallback')">
+              <span class="mh-image-label">MUSE &amp; HUE · SERVICE 82</span>
+            </div>
+            <div class="mh-card-content">
+              <span class="mh-card-category">O3+ &amp; Aroma Magic Facial Rituals</span>
+              <h3>Hydra Machine Add-on with Any Facial</h3>
+              <p>An optional enhancement that can be added to a selected facial.</p>
+              <div class="mh-card-bottom">
+                <div class="mh-card-price"><small>Price</small><strong>₹1,000</strong></div>
+                <button class="mh-add-btn" type="button" data-add-to-cart data-id="service-82" data-name="Hydra Machine Add-on with Any Facial" data-price="1000" data-price-label="₹1,000" data-variable="false" aria-label="Add Hydra Machine Add-on with Any Facial to cart">Add to Cart <span>＋</span></button>
+              </div>
+            </div>
+          </article></div>
+      </section></div>
+<div class="mh-empty-search" id="mhEmptySearch">No matching services found. Try a different search term.</div>
+<div class="mh-cart-reminder"><div><span class="mh-eyebrow">YOUR SESSION, YOUR WAY</span><h3>Have everything you need?</h3><p>Add services to your cart and send your selection to Muse &amp; Hue for an appointment enquiry.</p></div><button type="button" data-open-cart>Review Your Cart →</button></div>
+<p class="mh-demo-note">Prices shown are taken from the supplied Muse &amp; Hue rate card. Where a range is shown, the cart uses the lower amount as an estimate; the salon will confirm the final price. This demo cart sends an enquiry via WhatsApp and does not process online payments.</p>
+</div></section>
+</main>
+
+<footer class="site-footer">
+ <div class="container"><div class="footer-grid">
+  <div class="footer-brand"><a class="brand" href="index.html"><img class="brand-logo" src="assets/images/muse-hue-logo.webp" alt="Muse & Hue"></a><p>A considered unisex salon experience for hair, skin, grooming and beauty. Thoughtful care, personal style and a warm welcome for everyone.</p></div>
+  <div class="footer-col"><h4>Explore</h4><a href="services.html#service-menu">All Services</a><a href="services.html#service-menu">Service Catalogue</a><a href="stylists.html">Our Team</a><a href="lookbook.html">Lookbook</a></div>
+  <div class="footer-col"><h4>Discover</h4><a href="about.html">About Muse &amp; Hue</a><a href="contact.html">Contact</a><a href="book.html">Book Appointment</a></div>
+  <div class="footer-col"><h4>Visit the Salon</h4><a href="tel:+919073706968">+91 90737 06968</a><span>AB 36, Street Number 89,<br>New Town AA1, Kolkata 700156</span><a href="https://wa.me/919073706968" target="_blank" rel="noopener">WhatsApp Enquiry ↗</a></div>
+ </div><div class="footer-bottom"><span>© <span data-year></span> Muse &amp; Hue. All rights reserved.</span><span>Demo catalogue · prices subject to confirmation by the salon.</span></div></div>
+</footer>
+<button class="mh-cart-fab" type="button" data-open-cart aria-label="Open shopping cart">My Cart <span class="mh-cart-count" id="mhCartCount">0</span></button>
+<div class="mh-cart-overlay" id="mhCartOverlay" data-close-cart></div>
+<aside class="mh-cart-drawer" id="mhCartDrawer" role="dialog" aria-modal="true" aria-labelledby="mhCartTitle" aria-hidden="true">
+ <div class="mh-cart-head"><div><small>MUSE &amp; HUE · YOUR SELECTION</small><h3 id="mhCartTitle">Your Cart</h3></div><button class="mh-cart-close" type="button" data-close-cart aria-label="Close cart">×</button></div>
+ <div class="mh-cart-items" id="mhCartItems" aria-live="polite"><div class="mh-cart-empty"><strong>Your cart is waiting.</strong>Add a service to begin building your salon session.</div></div>
+ <div class="mh-cart-bottom"><div class="mh-cart-total"><span>Estimated total</span><strong id="mhCartTotal">₹0</strong></div><p class="mh-cart-disclaimer">Variable-price treatments are estimated from their starting price. Final pricing and availability are confirmed by the salon.</p><button class="mh-checkout" id="mhCheckout" type="button" disabled>Continue on WhatsApp →</button><button class="mh-continue" type="button" data-close-cart>Continue browsing</button></div>
+</aside>
+<script type="module" src="/src/main.ts"></script>
+<script>
+(function(){
+  const root=document.querySelector('.services-page');
+  if(!root || root.dataset.catalogReady==='true') return;
+  root.dataset.catalogReady='true';
+  const money=new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0});
+  const cart=new Map();
+  const drawer=document.getElementById('mhCartDrawer');
+  const overlay=document.getElementById('mhCartOverlay');
+  const itemsEl=document.getElementById('mhCartItems');
+  const totalEl=document.getElementById('mhCartTotal');
+  const countEl=document.getElementById('mhCartCount');
+  const checkout=document.getElementById('mhCheckout');
+  const search=document.getElementById('mhServiceSearch');
+  let lastFocus=null;
+  function openCart(){lastFocus=document.activeElement;drawer.classList.add('open');overlay.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';drawer.querySelector('.mh-cart-close').focus();}
+  function closeCart(){drawer.classList.remove('open');overlay.classList.remove('open');drawer.setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastFocus && lastFocus.focus)lastFocus.focus();}
+  root.querySelectorAll('[data-open-cart]').forEach(b=>b.addEventListener('click',openCart));
+  root.querySelectorAll('[data-close-cart]').forEach(b=>b.addEventListener('click',closeCart));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))closeCart();});
+  function renderCart(){
+    let count=0,total=0;cart.forEach(v=>{count+=v.qty;total+=v.price*v.qty;});
+    countEl.textContent=count;totalEl.textContent=money.format(total);checkout.disabled=count===0;
+    if(!cart.size){itemsEl.innerHTML='<div class="mh-cart-empty"><strong>Your cart is waiting.</strong>Add a service to begin building your salon session.</div>';return;}
+    itemsEl.innerHTML='';
+    cart.forEach((v,id)=>{
+      const line=document.createElement('div');line.className='mh-cart-line';
+      const left=document.createElement('div');
+      const title=document.createElement('h4');title.textContent=v.name;left.appendChild(title);
+      const note=document.createElement('small');note.textContent=(v.variable?'Starting price · ':'')+v.priceLabel;left.appendChild(note);
+      const controls=document.createElement('div');controls.className='mh-cart-controls';
+      const minus=document.createElement('button');minus.type='button';minus.textContent='−';minus.setAttribute('aria-label','Decrease quantity');minus.addEventListener('click',()=>changeQty(id,-1));
+      const qty=document.createElement('span');qty.textContent=v.qty;
+      const plus=document.createElement('button');plus.type='button';plus.textContent='+';plus.setAttribute('aria-label','Increase quantity');plus.addEventListener('click',()=>changeQty(id,1));
+      const remove=document.createElement('button');remove.type='button';remove.className='mh-remove';remove.textContent='Remove';remove.addEventListener('click',()=>{cart.delete(id);renderCart();});
+      controls.append(minus,qty,plus,remove);left.appendChild(controls);
+      const price=document.createElement('div');price.className='mh-cart-line-price';price.textContent=money.format(v.price*v.qty);
+      line.append(left,price);itemsEl.appendChild(line);
+    });
+  }
+  function changeQty(id,delta){const v=cart.get(id);if(!v)return;v.qty+=delta;if(v.qty<1)cart.delete(id);renderCart();}
+  root.querySelectorAll('[data-add-to-cart]').forEach(btn=>btn.addEventListener('click',()=>{
+    const id=btn.dataset.id;const found=cart.get(id);
+    if(found)found.qty+=1;else cart.set(id,{name:btn.dataset.name,price:Number(btn.dataset.price)||0,priceLabel:btn.dataset.priceLabel,variable:btn.dataset.variable==='true',qty:1});
+    btn.classList.add('added');btn.innerHTML='Added <span>✓</span>';
+    setTimeout(()=>{btn.classList.remove('added');btn.innerHTML='Add to Cart <span>＋</span>';},900);
+    renderCart();
+  }));
+  checkout.addEventListener('click',()=>{
+    if(!cart.size)return;
+    const lines=[];let total=0;
+    cart.forEach(v=>{lines.push('• '+v.name+' × '+v.qty+' — '+v.priceLabel);total+=v.price*v.qty;});
+    const message='Hello Muse & Hue, I would like to enquire about these services:\n\n'+lines.join('\n')+'\n\nEstimated total: '+money.format(total)+'\nPlease confirm availability and final pricing.';
+    window.open('https://wa.me/919073706968?text='+encodeURIComponent(message),'_blank','noopener');
+  });
+  // Category buttons now filter the catalogue in place: only the selected
+  // category is shown. The old horizontal scrolling/anchor behaviour is removed.
+  const categoryButtons=[...root.querySelectorAll('[data-category-filter]')];
+  const sections=[...root.querySelectorAll('[data-category-section]')];
+  const emptyState=document.getElementById('mhEmptySearch');
+  const filterStatus=document.getElementById('mhFilterStatus');
+  let activeCategory='all';
+
+  function applyCatalogueFilter(){
+    const query=search ? search.value.trim().toLowerCase() : '';
+    let totalVisible=0;
+
+    sections.forEach(section=>{
+      const categoryMatches=activeCategory==='all' || section.dataset.categorySection===activeCategory;
+      let visibleInSection=0;
+      section.querySelectorAll('[data-service-card]').forEach(card=>{
+        const haystack=(card.dataset.name+' '+card.textContent).toLowerCase();
+        const matches=categoryMatches && (!query || haystack.includes(query));
+        card.hidden=!matches;
+        if(matches){visibleInSection++;totalVisible++;}
+      });
+      section.hidden=!categoryMatches || visibleInSection===0;
+      const count=section.querySelector('.mh-category-count');
+      if(count){
+        const originalCount=section.querySelectorAll('[data-service-card]').length;
+        count.textContent=(query ? visibleInSection : originalCount).toString().padStart(2,'0')+' SERVICES';
+      }
+    });
+
+    if(emptyState) emptyState.classList.toggle('visible',totalVisible===0);
+    if(filterStatus){
+      const selected=categoryButtons.find(button=>button.dataset.categoryFilter===activeCategory);
+      const label=activeCategory==='all' ? 'All services' : (selected ? selected.textContent.trim() : 'Selected category');
+      filterStatus.textContent=totalVisible+' service'+(totalVisible===1?'':'s')+' · '+label;
+    }
+  }
+
+  categoryButtons.forEach(button=>{
+    button.addEventListener('click',()=>{
+      activeCategory=button.dataset.categoryFilter || 'all';
+      categoryButtons.forEach(item=>{
+        const selected=item===button;
+        item.classList.toggle('active',selected);
+        item.setAttribute('aria-pressed',selected?'true':'false');
+      });
+      if(search) search.value='';
+      applyCatalogueFilter();
+      // Keep the selected category results immediately in view without a slider.
+      const firstVisible=sections.find(section=>!section.hidden);
+      if(firstVisible){
+        firstVisible.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+      }
+    });
+  });
+
+  if(search) search.addEventListener('input',applyCatalogueFilter);
+  applyCatalogueFilter();
+  const year=root.querySelector('[data-year]');if(year)year.textContent=new Date().getFullYear();
+  renderCart();
+})();
+</script>
+</body></html>

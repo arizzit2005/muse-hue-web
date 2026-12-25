@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Stylists | Muse &amp; Hue</title>
+  <meta name="description" content="Meet the team at Muse &amp; Hue Unisex Salon in New Town, Kolkata. Explore the team and enquire about your preferred stylist.">
+  <meta name="theme-color" content="#090908">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* Muse & Hue — dedicated stylist page refinements */
+    .stylists-page {
+      --stylist-gold: #c8a35d;
+      --stylist-gold-light: #ead5a6;
+      --stylist-ink: #11100d;
+      --stylist-ivory: #f6f0e5;
+      background: #f5efe5;
+    }
+
+    .stylists-page .stylist-hero {
+      min-height: 500px;
+      border-bottom: 1px solid rgba(200,163,93,.34);
+    }
+
+    .stylists-page .stylist-hero::before {
+      background-position: center 44%;
+      filter: saturate(.72) contrast(1.08);
+    }
+
+    .stylists-page .stylist-hero::after {
+      background:
+        radial-gradient(ellipse at 76% 38%, rgba(200,163,93,.13), transparent 36%),
+        linear-gradient(90deg, rgba(7,7,6,.96) 0%, rgba(7,7,6,.82) 43%, rgba(7,7,6,.28) 100%),
+        linear-gradient(0deg, rgba(7,7,6,.32), transparent 55%);
+    }
+
+    .stylists-page .stylist-hero .hero-inner {
+      padding-top: 92px;
+      padding-bottom: 100px;
+    }
+
+    .stylists-page .stylist-hero h1 {
+      max-width: 760px;
+      font-size: clamp(50px, 6.4vw, 82px);
+      line-height: .98;
+    }
+
+    .stylists-page .stylist-hero .lead {
+      max-width: 560px;
+      margin-top: 22px;
+      color: rgba(246,240,229,.82);
+      line-height: 1.85;
+    }
+
+    .stylists-page .team-section {
+      padding-top: 82px;
+      padding-bottom: 90px;
+      background:
+        radial-gradient(ellipse at 4% 5%, rgba(200,163,93,.10), transparent 32%),
+        linear-gradient(180deg, #f8f3ea, #eee5d8);
+    }
+
+    .stylists-page .team-heading {
+      margin-bottom: 30px;
+    }
+
+    .stylists-page .team-heading h2 {
+      margin-top: 12px;
+      color: #17140f;
+      font-size: clamp(40px, 4.8vw, 62px);
+    }
+
+    .stylists-page .team-heading .lead {
+      max-width: 440px;
+      color: #756b5e;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .stylists-page .stylist-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 28px 0 25px;
+      padding: 15px 18px;
+      border: 1px solid rgba(113,85,43,.17);
+      border-radius: 16px;
+      background: rgba(255,250,241,.82);
+    }
+
+    .stylists-page .stylist-toolbar-copy {
+      color: #6f6558;
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .stylists-page .stylist-toolbar-copy strong {
+      display: block;
+      margin-bottom: 2px;
+      color: #211d16;
+      font-size: 12px;
+    }
+
+    .stylists-page .stylist-search-wrap {
+      position: relative;
+      width: min(350px, 100%);
+      flex: 0 1 350px;
+    }
+
+    .stylists-page .stylist-search-wrap::before {
+      position: absolute;
+      top: 50%;
+      left: 15px;
+      color: #92713e;
+      content: "⌕";
+      font-size: 21px;
+      transform: translateY(-55%);
+      pointer-events: none;
+    }
+
+    .stylists-page .stylist-search {
+      width: 100%;
+      min-height: 46px;
+      padding: 0 16px 0 42px;
+      border: 1px solid rgba(113,85,43,.23);
+      border-radius: 999px;
+      outline: none;
+      background: #fffdf8;
+      color: #211d16;
+      font: inherit;
+      font-size: 12px;
+      transition: border-color .25s, box-shadow .25s;
+    }
+
+    .stylists-page .stylist-search:focus {
+      border-color: var(--stylist-gold);
+      box-shadow: 0 0 0 4px rgba(200,163,93,.14);
+    }
+
+    .stylists-page .stylist-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 19px;
+    }
+
+    .stylists-page .stylist-profile {
+      position: relative;
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid rgba(117,87,44,.18);
+      border-radius: 19px;
+      background: #fffaf2;
+      box-shadow: 0 9px 26px rgba(44,32,16,.055);
+      transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .stylists-page .stylist-profile:hover {
+      transform: translateY(-6px);
+      border-color: rgba(181,139,70,.62);
+      box-shadow: 0 20px 42px rgba(43,32,17,.13);
+    }
+
+    .stylists-page .stylist-portrait {
+      position: relative;
+      display: grid;
+      min-height: 220px;
+      place-items: center;
+      overflow: hidden;
+      isolation: isolate;
+      background:
+        radial-gradient(circle at 75% 15%, rgba(234,213,166,.22), transparent 27%),
+        linear-gradient(140deg, #2c261b 0%, #14120e 58%, #4b3820 100%);
+      color: var(--stylist-gold-light);
+    }
+
+    .stylists-page .stylist-portrait::before,
+    .stylists-page .stylist-portrait::after {
+      position: absolute;
+      z-index: -1;
+      border: 1px solid rgba(234,213,166,.23);
+      border-radius: 50%;
+      content: "";
+    }
+
+    .stylists-page .stylist-portrait::before {
+      width: 190px;
+      height: 190px;
+      transform: translate(42px, 25px);
+    }
+
+    .stylists-page .stylist-portrait::after {
+      width: 245px;
+      height: 245px;
+      transform: translate(42px, 25px);
+    }
+
+    .stylists-page .stylist-initials {
+      display: grid;
+      width: 112px;
+      height: 112px;
+      place-items: center;
+      border: 1px solid rgba(234,213,166,.68);
+      border-radius: 50%;
+      background: linear-gradient(145deg, rgba(234,213,166,.15), rgba(10,9,7,.24));
+      color: #f0d9a9;
+      font-family: var(--serif, "Cormorant Garamond", Georgia, serif);
+      font-size: 48px;
+      letter-spacing: -.04em;
+      box-shadow: 0 10px 34px rgba(0,0,0,.18), inset 0 0 24px rgba(234,213,166,.07);
+    }
+
+    .stylists-page .stylist-number {
+      position: absolute;
+      top: 15px;
+      left: 17px;
+      color: rgba(246,240,229,.73);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .2em;
+    }
+
+    .stylists-page .stylist-label {
+      position: absolute;
+      right: 16px;
+      bottom: 14px;
+      color: rgba(234,213,166,.83);
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .2em;
+    }
+
+    .stylists-page .stylist-info {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 20px 21px 21px;
+    }
+
+    .stylists-page .stylist-role {
+      margin-bottom: 8px;
+      color: #98713a;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+
+    .stylists-page .stylist-info h3 {
+      color: #17140f;
+      font-family: var(--serif, "Cormorant Garamond", Georgia, serif);
+      font-size: 29px;
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -.025em;
+    }
+
+    .stylists-page .stylist-info p {
+      min-height: 42px;
+      margin-top: 10px;
+      color: #756b5e;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    .stylists-page .stylist-card-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 19px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(113,85,43,.15);
+    }
+
+    .stylists-page .stylist-card-action span {
+      color: #817767;
+      font-size: 9px;
+    }
+
+    .stylists-page .stylist-card-action .btn {
+      min-height: 39px;
+      padding: 0 16px;
+      font-size: 10px;
+    }
+
+    .stylists-page .stylist-profile[hidden] {
+      display: none !important;
+    }
+
+    .stylists-page .stylist-empty {
+      margin-top: 18px;
+      padding: 24px;
+      border: 1px dashed rgba(113,85,43,.3);
+      border-radius: 14px;
+      color: #766b5c;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    .stylists-page .stylist-values {
+      padding: 82px 0;
+      background:
+        radial-gradient(ellipse at 90% 10%, rgba(200,163,93,.12), transparent 32%),
+        #0b0a08;
+    }
+
+    .stylists-page .stylist-values .center h2 {
+      margin: 12px 0 15px;
+      color: var(--stylist-ivory);
+    }
+
+    .stylists-page .stylist-values .center .lead {
+      max-width: 570px;
+      color: rgba(246,240,229,.7);
+      font-size: 13px;
+    }
+
+    .stylists-page .value-card {
+      border-color: rgba(200,163,93,.23);
+      background: rgba(255,250,241,.055);
+    }
+
+    .stylists-page .value-card h3 {
+      color: var(--stylist-ivory);
+    }
+
+    .stylists-page .value-card p {
+      color: rgba(246,240,229,.67);
+    }
+
+    .stylists-page .team-cta {
+      padding: 55px 0 80px;
+      background: #f5efe5;
+    }
+
+    .stylists-page .team-cta-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: 38px 42px;
+      border: 1px solid rgba(200,163,93,.34);
+      border-radius: 22px;
+      background:
+        radial-gradient(ellipse at 92% 0%, rgba(200,163,93,.18), transparent 36%),
+        linear-gradient(120deg, #11100d, #282116);
+      color: var(--stylist-ivory);
+      box-shadow: 0 20px 48px rgba(39,28,12,.13);
+    }
+
+    .stylists-page .team-cta-panel h2 {
+      margin: 11px 0;
+      font-size: clamp(32px, 4vw, 46px);
+    }
+
+    .stylists-page .team-cta-panel p {
+      max-width: 560px;
+      color: rgba(246,240,229,.7);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .stylists-page .team-cta-actions {
+      display: flex;
+      flex: 0 0 auto;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    @media (max-width: 900px) {
+      .stylists-page .stylist-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .stylists-page .stylist-portrait {
+        min-height: 205px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .stylists-page .stylist-hero {
+        min-height: 430px;
+      }
+      .stylists-page .stylist-hero .hero-inner {
+        padding-top: 72px;
+        padding-bottom: 80px;
+      }
+      .stylists-page .team-section {
+        padding-top: 60px;
+        padding-bottom: 65px;
+      }
+      .stylists-page .stylist-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+      }
+      .stylists-page .stylist-search-wrap {
+        width: 100%;
+        flex-basis: auto;
+      }
+      .stylists-page .stylist-grid {
+        gap: 13px;
+      }
+      .stylists-page .stylist-portrait {
+        min-height: 170px;
+      }
+      .stylists-page .stylist-info {
+        padding: 15px;
+      }
+      .stylists-page .stylist-info h3 {
+        font-size: 24px;
+      }
+      .stylists-page .stylist-info p {
+        min-height: 58px;
+        font-size: 10px;
+      }
+      .stylists-page .stylist-card-action {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+      .stylists-page .team-cta-panel {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 29px 24px;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .stylists-page .stylist-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .stylists-page .stylist-portrait {
+        min-height: 132px;
+      }
+      .stylists-page .stylist-initials {
+        width: 76px;
+        height: 76px;
+        font-size: 34px;
+      }
+      .stylists-page .stylist-number {
+        top: 10px;
+        left: 10px;
+        font-size: 7px;
+      }
+      .stylists-page .stylist-label {
+        right: 10px;
+        bottom: 9px;
+        font-size: 6px;
+      }
+      .stylists-page .stylist-info {
+        padding: 12px;
+      }
+      .stylists-page .stylist-role {
+        font-size: 7px;
+        letter-spacing: .12em;
+      }
+      .stylists-page .stylist-info h3 {
+        font-size: 20px;
+        overflow-wrap: anywhere;
+      }
+      .stylists-page .stylist-info p {
+        min-height: 72px;
+        font-size: 9px;
+      }
+      .stylists-page .stylist-card-action .btn {
+        width: 100%;
+        padding-inline: 8px;
+        font-size: 9px;
+      }
+      .stylists-page .team-cta-actions {
+        width: 100%;
+      }
+      .stylists-page .team-cta-actions .btn {
+        width: 100%;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .stylists-page .stylist-profile,
+      .stylists-page .stylist-search {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="stylists-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Muse &amp; Hue home">
+        <img class="brand-logo" src="assets/images/muse-hue-logo.webp" alt="Muse &amp; Hue Unisex Salon">
+      </a>
+
+      <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services &amp; Pricing</a>
+        <a class="active" href="stylists.html" aria-current="page">Stylists</a>
+        <a href="lookbook.html">Lookbook</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-sm shine" href="book.html">Book a Session <span class="arrow">→</span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero hero stylist-hero" style="--hero:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&amp;fit=crop&amp;w=1900&amp;q=85')">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal is-visible">
+          <span class="eyebrow light">The people behind the experience</span>
+          <h1>Good style begins<br>with <span class="gold-text">good hands.</span></h1>
+          <p class="lead">Meet the people who make every visit to Muse &amp; Hue personal. Choose a team member by name and enquire about their availability for your preferred service.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#our-team">Meet the Team <span class="arrow">↓</span></a>
+            <a class="btn btn-outline" href="book.html">Book a Session <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="The Muse and Hue experience">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">✧</span>
+          <div><strong>Personal Attention</strong><small>Care shaped around you</small></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">◇</span>
+          <div><strong>Professional Care</strong><small>Thoughtful salon service</small></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">✦</span>
+          <div><strong>Comfort First</strong><small>A welcoming experience</small></div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">◎</span>
+          <div><strong>Truly Unisex</strong><small>For every guest</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team-section" id="our-team">
+      <div class="container">
+        <div class="section-head team-heading reveal">
+          <div>
+            <span class="eyebrow">Meet our team</span>
+            <h2>People make the <span class="gold-text">difference.</span></h2>
+          </div>
+          <p class="lead">Find your preferred team member below. You can enquire about a stylist directly or request an appointment with the salon.</p>
+        </div>
+
+        <div class="stylist-toolbar reveal">
+          <div class="stylist-toolbar-copy">
+            <strong>Find your preferred stylist</strong>
+            Search by name to narrow the team list.
+          </div>
+          <label class="stylist-search-wrap">
+            <span class="skip-link">Search stylists</span>
+            <input class="stylist-search" id="stylistSearch" type="search" placeholder="Search a stylist by name..." autocomplete="off" aria-label="Search stylists by name">
+          </label>
+        </div>
+
+        <div class="stylist-grid" id="stylistGrid">
+          <article class="stylist-profile reveal reveal-delay-1" data-name="abhijit majumder">
+            <div class="stylist-portrait">
+              <span class="stylist-number">TEAM MEMBER 01</span>
+              <span class="stylist-initials" aria-hidden="true">AM</span>
+              <span class="stylist-label">MUSE &amp; HUE</span>
+            </div>
+            <div class="stylist-info">
+              <span class="stylist-role">Salon Team</span>
+              <h3>Abhijit Majumder</h3>
+              <p>Enquire about availability and the service you would like to book.</p>
+              <div class="stylist-card-action">
+                <span>Appointment by enquiry</span>
+                <a class="btn btn-dark btn-sm" target="_blank" rel="noopener" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment%20with%20Abhijit%20Majumder.">Enquire <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stylist-profile reveal reveal-delay-2" data-name="moumita hossain">
+            <div class="stylist-portrait">
+              <span class="stylist-number">TEAM MEMBER 02</span>
+              <span class="stylist-initials" aria-hidden="true">MH</span>
+              <span class="stylist-label">MUSE &amp; HUE</span>
+            </div>
+            <div class="stylist-info">
+              <span class="stylist-role">Salon Team</span>
+              <h3>Moumita Hossain</h3>
+              <p>Enquire about availability and the service you would like to book.</p>
+              <div class="stylist-card-action">
+                <span>Appointment by enquiry</span>
+                <a class="btn btn-dark btn-sm" target="_blank" rel="noopener" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment%20with%20Moumita%20Hossain.">Enquire <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stylist-profile reveal reveal-delay-3" data-name="pooja thakur">
+            <div class="stylist-portrait">
+              <span class="stylist-number">TEAM MEMBER 03</span>
+              <span class="stylist-initials" aria-hidden="true">PT</span>
+              <span class="stylist-label">MUSE &amp; HUE</span>
+            </div>
+            <div class="stylist-info">
+              <span class="stylist-role">Salon Team</span>
+              <h3>Pooja Thakur</h3>
+              <p>Enquire about availability and the service you would like to book.</p>
+              <div class="stylist-card-action">
+                <span>Appointment by enquiry</span>
+                <a class="btn btn-dark btn-sm" target="_blank" rel="noopener" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment%20with%20Pooja%20Thakur.">Enquire <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stylist-profile reveal reveal-delay-1" data-name="sadhana roy">
+            <div class="stylist-portrait">
+              <span class="stylist-number">TEAM MEMBER 04</span>
+              <span class="stylist-initials" aria-hidden="true">SR</span>
+              <span class="stylist-label">MUSE &amp; HUE</span>
+            </div>
+            <div class="stylist-info">
+              <span class="stylist-role">Salon Team</span>
+              <h3>Sadhana Roy</h3>
+              <p>Enquire about availability and the service you would like to book.</p>
+              <div class="stylist-card-action">
+                <span>Appointment by enquiry</span>
+                <a class="btn btn-dark btn-sm" target="_blank" rel="noopener" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment%20with%20Sadhana%20Roy.">Enquire <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="stylist-profile reveal reveal-delay-2" data-name="subir mondal">
+            <div class="stylist-portrait">
+              <span class="stylist-number">TEAM MEMBER 05</span>
+              <span class="stylist-initials" aria-hidden="true">SM</span>
+              <span class="stylist-label">MUSE &amp; HUE</span>
+            </div>
+            <div class="stylist-info">
+              <span class="stylist-role">Salon Team</span>
+              <h3>Subir Mondal</h3>
+              <p>Enquire about availability and the service you would like to book.</p>
+              <div class="stylist-card-action">
+                <span>Appointment by enquiry</span>
+                <a class="btn btn-dark btn-sm" target="_blank" rel="noopener" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment%20with%20Subir%20Mondal.">Enquire <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="stylist-empty" id="stylistEmpty" role="status" hidden>No team members match that name. Try another search.</p>
+      </div>
+    </section>
+
+    <section class="stylist-values">
+      <div class="container">
+        <div class="center reveal">
+          <span class="eyebrow light">The Muse &amp; Hue approach</span>
+          <h2>Listen first. <span class="gold-text">Care thoughtfully.</span></h2>
+          <p class="lead">A good salon visit starts with understanding what you want. Our team is here to help you choose a service and make your appointment comfortable.</p>
+        </div>
+        <div class="value-grid" style="margin-top:35px">
+          <article class="value-card reveal">
+            <span class="value-icon">✧</span>
+            <h3>Personal Consultation</h3>
+            <p>Share your preferences before choosing a service.</p>
+          </article>
+          <article class="value-card reveal reveal-delay-1">
+            <span class="value-icon">◇</span>
+            <h3>Considered Service</h3>
+            <p>Choose from the salon's hair, skin and grooming menu.</p>
+          </article>
+          <article class="value-card reveal reveal-delay-2">
+            <span class="value-icon">✦</span>
+            <h3>Individual Attention</h3>
+            <p>Let the team know what matters to you during your visit.</p>
+          </article>
+          <article class="value-card reveal reveal-delay-3">
+            <span class="value-icon">◎</span>
+            <h3>Welcoming for Everyone</h3>
+            <p>A unisex salon experience designed around every guest.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-cta">
+      <div class="container">
+        <div class="team-cta-panel reveal">
+          <div>
+            <span class="eyebrow light">Your next visit</span>
+            <h2>Choose your stylist.<br><span class="gold-text">Plan your appointment.</span></h2>
+            <p>Tell us who you would like to see and which service you have in mind. The salon team can help confirm availability.</p>
+          </div>
+          <div class="team-cta-actions">
+            <a class="btn" href="book.html">Book a Session <span class="arrow">→</span></a>
+            <a class="btn btn-outline" target="_blank" rel="noopener" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20a%20stylist%20appointment.">WhatsApp Enquiry <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html">
+            <img class="brand-logo" src="assets/images/muse-hue-logo.webp" alt="Muse &amp; Hue">
+          </a>
+          <p>A considered unisex salon experience for hair, skin, grooming and beauty. Thoughtful care, personal style and a warm welcome for everyone.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="services.html#service-menu">Services</a>
+          <a href="services.html#price-list">Full Price List</a>
+          <a href="stylists.html">Our Team</a>
+          <a href="lookbook.html">Lookbook</a>
+        </div>
+        <div class="footer-col">
+          <h4>Discover</h4>
+          <a href="about.html">About Muse &amp; Hue</a>
+          <a href="contact.html">Contact</a>
+          <a href="book.html">Book Appointment</a>
+          <a href="https://www.museandhue.in" target="_blank" rel="noopener">Official Website ↗</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit the Salon</h4>
+          <a href="tel:+919073706968">+91 90737 06968</a>
+          <span>AB 36, Street Number 89,<br>New Town AA1, Kolkata 700156</span>
+          <a href="https://wa.me/919073706968" target="_blank" rel="noopener">WhatsApp Enquiry ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> Muse &amp; Hue. All rights reserved.</span>
+        <span>Stylist availability is subject to salon confirmation.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919073706968?text=Hello%20Muse%20%26%20Hue%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" aria-label="Chat with Muse and Hue on WhatsApp">✆</a>
+
+  <script type="module" src="/src/main.ts"></script>
+  <script>
+    (function () {
+      const search = document.getElementById('stylistSearch');
+      const grid = document.getElementById('stylistGrid');
+      const empty = document.getElementById('stylistEmpty');
+      if (!search || !grid || !empty) return;
+
+      const cards = Array.from(grid.querySelectorAll('.stylist-profile'));
+
+      search.addEventListener('input', function () {
+        const query = search.value.trim().toLocaleLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach(function (card) {
+          const name = (card.dataset.name || card.textContent).toLocaleLowerCase();
+          const matches = name.includes(query);
+          card.hidden = !matches;
+          if (matches) visibleCount += 1;
+        });
+
+        empty.hidden = visibleCount !== 0;
+      });
+    })();
+  </script>
+</body>
+</html>
